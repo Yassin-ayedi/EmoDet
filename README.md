@@ -1,4 +1,6 @@
 # Emotion Detection Project
+<img width="1260" height="676" alt="image" src="https://github.com/user-attachments/assets/19674d6e-ada9-47e9-81a2-d861813d8525" />
+
 
 This project is a simple **emotion detection system** that classifies the emotion of a given text message. It was built mainly to practice **TensorFlow basics** and will be improved in the future with a larger dataset and more advanced features.
 
