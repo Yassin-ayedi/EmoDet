@@ -8,7 +8,6 @@ The project includes:
 - 🧠 A **TensorFlow model** for text-based emotion detection.
 - 🌐 A **Flask API backend** to serve predictions from the trained model.
 - 🎨 A **Flutter UI** with a brief mention of **Rive animation** to express the predicted emotion.
-- 🎥 A **demo video (desktop app)** to show the project in action.
 
 The original Rive animation was obtained from the **Rive Marketplace**: [Mood Tracker Rive File](https://rive.app/marketplace/15808-29892-mood-tracker). It has been slightly customized (background removed and resized) for the Flutter app.
 
@@ -28,7 +27,6 @@ EmotionDetection/
 │   ├── emotion_model.h5
 │   └── tokenizer.pkl
 │
-├── demo.mp4              # Video demo of the desktop app
 │
 └── README.md             # Project documentation
 ```
@@ -37,7 +35,6 @@ EmotionDetection/
 
 - Enter a message, and the system predicts the **emotion** (e.g., happy, sad, angry, love, scared).
 - **Custom Rive animation** briefly visualizes the predicted emotion in the Flutter UI.
-- Includes a **video demo** of the desktop application.
 
 ## ⚙️ Setup & Installation
 
